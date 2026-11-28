@@ -3,7 +3,7 @@
   "name": "gryz",
   "displayName": "Gryz",
   "description": "Shared context for every AI bot you use. Save docs, notes, tasks and decisions in Gryz, and pick up the same work in any agent or chat.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Save this plan to Gryz",
