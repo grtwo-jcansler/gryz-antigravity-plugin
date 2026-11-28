@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "gryz",
+  "displayName": "Gryz",
+  "description": "Shared context for every AI bot you use. Save docs, notes, tasks and decisions in Gryz, and pick up the same work in any agent or chat.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Save this plan to Gryz",
+    "What did I decide about this project?",
+    "Show my open Gryz tasks"
+  ],
+  "author": { "name": "GRTwo Digital", "url": "https://www.gryz.ai" },
+  "homepage": "https://www.gryz.ai/docs/mcp/setup/",
+  "repository": "https://github.com/grtwo-jcansler/gryz-antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["context", "memory", "documents", "notes", "tasks", "projects", "skills", "agents", "mcp"]
+}
